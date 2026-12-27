@@ -1,6 +1,6 @@
 from pathlib import Path
 
-blink_reason = "I froze at 99% because the last 1% was your 4GB update, three video calls, and a fridge livestreaming itself — even a router needs to blink."
-blink_path = Path("/output/entry.txt")
-blink_path.parent.mkdir(parents=True, exist_ok=True)
-blink_path.write_text(blink_reason.strip())
+fridge_support_line = "I stopped at 99% because the final 1% contained your game update, two Zoom calls and a smart fridge asking for emotional support."
+fridge_support_path = Path("/output/entry.txt")
+fridge_support_path.parent.mkdir(parents=True, exist_ok=True)
+fridge_support_path.write_text(fridge_support_line.strip())
