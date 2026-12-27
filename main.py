@@ -1,6 +1,6 @@
 from pathlib import Path
 
-router_excuse = "I dropped you at 99% so the last percent could feel special; also, your download was hogging my entire personality."
-target_file = Path("/output/entry.txt")
-target_file.parent.mkdir(parents=True, exist_ok=True)
-target_file.write_text(router_excuse.strip())
+blink_reason = "I froze at 99% because the last 1% was your 4GB update, three video calls, and a fridge livestreaming itself — even a router needs to blink."
+blink_path = Path("/output/entry.txt")
+blink_path.parent.mkdir(parents=True, exist_ok=True)
+blink_path.write_text(blink_reason.strip())
